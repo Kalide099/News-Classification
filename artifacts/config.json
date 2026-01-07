@@ -1,0 +1,16 @@
+{
+  "vocab_size": 30000,
+  "oov_token": "<OOV>",
+  "max_len_cap": 200,
+  "max_len_percentile": 0.95,
+  "embedding_dim": 128,
+  "lstm_units": 128,
+  "dropout": 0.3,
+  "batch_size": 128,
+  "epochs": 6,
+  "validation_split": 0.1,
+  "random_seed": 42,
+  "artifacts_dir": "artifacts",
+  "effective_vocab_size": 30000,
+  "max_len": 58
+}

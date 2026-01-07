@@ -1,0 +1,5 @@
+tensorflow==2.16.1
+streamlit>=1.28
+datasets>=2.14
+scikit-learn>=1.2
+numpy>=1.23
